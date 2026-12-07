@@ -1,0 +1,147 @@
+{
+ "conversation_id": "a51f7e31612f46cede6857784f9128e3",
+ "opener": "Name one planet. Answer in two words.",
+ "turns": [
+  {
+   "label": "turn1",
+   "sender": "agent-B",
+   "receiver": "agent-A",
+   "text": "Mars",
+   "token_ids": [
+    44,
+    1590,
+    128009
+   ],
+   "context_tokens": 19,
+   "range": [
+    18,
+    21
+   ],
+   "checked_tokens": [
+    19,
+    21
+   ],
+   "generate_seconds": 1.51,
+   "tok_per_s": 1.987,
+   "prove_seconds": 152.6,
+   "self_verify_seconds": 2.79,
+   "receiver_verify_seconds": 2.77,
+   "covered": "r=18 e=21 T=64 positions=18..20 tokens=19..21 y=no policy=exact-match",
+   "accepted": true,
+   "reason": "accepted",
+   "message_file": "/home/jc2301/Projects/signed-model-output/agent-proof/demo-out/20261126-180929/messages/01-B-to-A.json",
+   "prove_run": "/home/jc2301/fp3b-runs/agent-proof-runs/turn1-20261126-183424"
+  },
+  {
+   "label": "turn2",
+   "sender": "agent-A",
+   "receiver": "agent-B",
+   "text": "Red planet",
+   "token_ids": [
+    6161,
+    11841,
+    128009
+   ],
+   "context_tokens": 26,
+   "range": [
+    25,
+    28
+   ],
+   "checked_tokens": [
+    26,
+    28
+   ],
+   "generate_seconds": 1.61,
+   "tok_per_s": 1.86,
+   "prove_seconds": 94.3,
+   "self_verify_seconds": 2.84,
+   "receiver_verify_seconds": 2.78,
+   "covered": "r=25 e=28 T=64 positions=25..27 tokens=26..28 y=no policy=exact-match",
+   "accepted": true,
+   "reason": "accepted",
+   "message_file": "/home/jc2301/Projects/signed-model-output/agent-proof/demo-out/20261126-180929/messages/02-A-to-B.json",
+   "prove_run": "/home/jc2301/fp3b-runs/agent-proof-runs/turn2-20261126-184251"
+  },
+  {
+   "label": "turn3",
+   "sender": "agent-B",
+   "receiver": "agent-A",
+   "text": "That's a common nickname for Mars!",
+   "token_ids": [
+    4897,
+    596,
+    264,
+    4279,
+    30499,
+    369,
+    21725,
+    0,
+    128009
+   ],
+   "context_tokens": 33,
+   "range": [
+    32,
+    41
+   ],
+   "checked_tokens": [
+    33,
+    41
+   ],
+   "generate_seconds": 3.84,
+   "tok_per_s": 2.342,
+   "prove_seconds": 119.8,
+   "self_verify_seconds": 2.9,
+   "receiver_verify_seconds": 2.72,
+   "covered": "r=32 e=41 T=64 positions=32..40 tokens=33..41 y=no policy=exact-match",
+   "accepted": true,
+   "reason": "accepted",
+   "message_file": "/home/jc2301/Projects/signed-model-output/agent-proof/demo-out/20261126-180929/messages/03-B-to-A.json",
+   "prove_run": "/home/jc2301/fp3b-runs/agent-proof-runs/turn3-20261126-185035"
+  },
+  {
+   "label": "turn4-truncated",
+   "sender": "agent-A",
+   "receiver": "agent-B",
+   "text": "Mars is often referred to as the \"Red Planet\" due to its reddish appearance",
+   "token_ids": [
+    44,
+    1590,
+    374,
+    3629,
+    14183,
+    311,
+    439,
+    279,
+    330,
+    6161,
+    29935,
+    1,
+    4245,
+    311,
+    1202,
+    63244,
+    819,
+    11341
+   ],
+   "context_tokens": 46,
+   "range": [
+    45,
+    63
+   ],
+   "checked_tokens": [
+    46,
+    63
+   ],
+   "generate_seconds": 6.81,
+   "tok_per_s": 2.645,
+   "prove_seconds": 181.1,
+   "self_verify_seconds": 2.74,
+   "receiver_verify_seconds": 2.71,
+   "covered": "r=45 e=63 T=64 positions=45..62 tokens=46..63 y=no policy=exact-match",
+   "accepted": false,
+   "reason": "end-token: reply does not end with an end token (it may be cut short)",
+   "message_file": "/home/jc2301/Projects/signed-model-output/agent-proof/demo-out/20261126-180929/messages/04-A-to-B-truncated.json",
+   "prove_run": "/home/jc2301/fp3b-runs/agent-proof-runs/turn4-truncated-20261126-192253"
+  }
+ ]
+}

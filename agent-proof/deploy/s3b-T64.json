@@ -1,0 +1,23 @@
+{
+ "name": "s3b-T64",
+ "model_note": "Llama 3.2 3B Instruct, integer model packed in FlashProve MoE layout, kit r28b, 64-token window",
+ "commitment_id": "fca60c42302b4a3a8d6d7f56e79bffe2f1d45b6708fdacaf664d8274e7b67adf",
+ "config_sha256": {
+  "policy.txt": "0345b89b2088ac84dba8f33d8dffe69c47a583e1247d2e2995257108e8b3a929",
+  "KL.bin": "0f6276796b258df8c0cb1d881d71fe75caa63d92529bc22d08b08831e3d6b341",
+  "layout.txt": "e5249eb5bddcafb06242ae4c50ea7e2b7d0f16882dc478913c64d36c6b838cfa"
+ },
+ "kit": "/home/jc2301/Projects/signed-model-output/wt-llama32-3b/llama32/kits/r28b",
+ "config_dir": "/home/jc2301/fp3b-runs/s3b/config",
+ "public_key_dir": "/home/jc2301/fp3b-runs/s3b/ivk",
+ "secret_key_dir": "/home/jc2301/fp3b-runs/s3b/isk",
+ "gguf_dir": "/home/jc2301/fp3b-runs/gguf_L28",
+ "tokenizer": "/home/jc2301/fp3b-runs/hf/Llama-3.2-3B-Instruct/tokenizer.json",
+ "end_tokens": [128001, 128008, 128009],
+ "prover": "/home/jc2301/Projects/signed-model-output/wt-llama32-3b/prover/build/hc/cp_prove",
+ "verifier": "/home/jc2301/Projects/signed-model-output/FlashProve/bin/cp_verify",
+ "runs_root": "/home/jc2301/fp3b-runs/agent-proof-runs",
+ "gpu_lock": "/home/jc2301/Projects/signed-model-output/.gpu.lock",
+ "cuda_bin": "/home/jc2301/cuda-13.2.86/nvidia/cu13/bin",
+ "batch_budget": 20
+}

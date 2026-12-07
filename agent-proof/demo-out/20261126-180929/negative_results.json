@@ -1,0 +1,133 @@
+[
+ {
+  "test": "control: honest turn 1",
+  "accepted": true,
+  "reason": "accepted",
+  "expected_check": null,
+  "as_expected": true,
+  "failed_checks": []
+ },
+ {
+  "test": "tampered reply token",
+  "accepted": false,
+  "reason": "cp_verify: cp_verify did not accept: exit 1, last line 'NO: proof-refused' [NO: proof-refused; 0.88 s]",
+  "expected_check": "cp_verify",
+  "as_expected": true,
+  "failed_checks": [
+   "cp_verify"
+  ]
+ },
+ {
+  "test": "tampered context",
+  "accepted": false,
+  "reason": "context: context hash differs from my own copy of the conversation",
+  "expected_check": "context",
+  "as_expected": true,
+  "failed_checks": [
+   "context",
+   "request"
+  ]
+ },
+ {
+  "test": "wrong commitment ID",
+  "accepted": false,
+  "reason": "commitment: commitment ID 01712f67aab8c0f9.. is not pinned for agent-B",
+  "expected_check": "commitment",
+  "as_expected": true,
+  "failed_checks": [
+   "commitment",
+   "cp_verify"
+  ]
+ },
+ {
+  "test": "replayed message",
+  "accepted": false,
+  "reason": "freshness: envelope already accepted (replay); seq 1 is not the next (2); prev_hash is not the last accepted message",
+  "expected_check": "freshness",
+  "as_expected": true,
+  "failed_checks": [
+   "freshness",
+   "context",
+   "request",
+   "cp_verify"
+  ]
+ },
+ {
+  "test": "bad signature (bit flip)",
+  "accepted": false,
+  "reason": "signature: signature does not verify with the pinned key of 'agent-B'",
+  "expected_check": "signature",
+  "as_expected": true,
+  "failed_checks": [
+   "signature"
+  ]
+ },
+ {
+  "test": "signature by an impostor key",
+  "accepted": false,
+  "reason": "signature: signature does not verify with the pinned key of 'agent-B'",
+  "expected_check": "signature",
+  "as_expected": true,
+  "failed_checks": [
+   "signature"
+  ]
+ },
+ {
+  "test": "tampered token, not re-signed",
+  "accepted": false,
+  "reason": "signature: signature does not verify with the pinned key of 'agent-B'",
+  "expected_check": "signature",
+  "as_expected": true,
+  "failed_checks": [
+   "signature",
+   "request",
+   "text",
+   "cp_verify"
+  ]
+ },
+ {
+  "test": "reply stops before the end token",
+  "accepted": false,
+  "reason": "end-token: reply does not end with an end token (it may be cut short)",
+  "expected_check": "end-token",
+  "as_expected": true,
+  "failed_checks": [
+   "end-token"
+  ]
+ },
+ {
+  "test": "proof for a different context",
+  "accepted": false,
+  "reason": "request: my rebuilt request file differs from the sender's (proof is for another window)",
+  "expected_check": "request",
+  "as_expected": true,
+  "failed_checks": [
+   "request",
+   "cp_verify"
+  ]
+ },
+ {
+  "test": "rollover to unvouched ID",
+  "accepted": false,
+  "reason": "rollover: signed by the agent, but the new commitment ID is not vouched for in my registry (get it from the party that vouches for the model)",
+  "expected_check": "vouching",
+  "as_expected": true,
+  "failed_checks": []
+ },
+ {
+  "test": "rollover to vouched ID",
+  "accepted": true,
+  "reason": "rollover accepted: new commitment is vouched and the agent signed the switch",
+  "expected_check": null,
+  "as_expected": true,
+  "failed_checks": []
+ },
+ {
+  "test": "rollover signed by impostor",
+  "accepted": false,
+  "reason": "rollover: bad signature or unknown sender",
+  "expected_check": "signature",
+  "as_expected": true,
+  "failed_checks": []
+ }
+]

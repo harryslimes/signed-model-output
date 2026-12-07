@@ -1,0 +1,24 @@
+# separate repos / clones (FlashProve work is in the fork, see README)
+FlashProve/
+wt-llama32-3b/
+wt-tinyllama/
+third-party/
+third-party-patches/
+gb10-port.patch
+
+# local machine files and secrets
+.mcp.json
+.gpu.lock
+agent-proof/keys/
+**/isk/
+
+# environments, caches, data, large outputs
+.venv/
+.hf/
+__pycache__/
+qwen-toy/data/
+qwen-toy/ckpt/
+agent-proof/demo-out/*/messages/
+agent-proof/demo-out/*/work/
+*.log
+!agent-proof/demo-out/*/demo-live.log

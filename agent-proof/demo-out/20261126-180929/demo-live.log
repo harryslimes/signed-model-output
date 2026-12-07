@@ -1,0 +1,216 @@
+== demo output: /home/jc2301/Projects/signed-model-output/agent-proof/demo-out/20261126-180929
+== open  conversation a51f7e31612f46cede6857784f9128e3  A -> B  opener 'Name one planet. Answer in two words.': B says open accepted
+
+== turn1: agent-B generates, proves, signs -> agent-A
+intgen: loaded L=28 T=64 V=128256 on cuda in 52 s; wsums.txt comparison: MATCH
+   reply: 'Mars'  (3 tokens: [44, 1590, 128009])
+   window: context 19 tokens + reply 3 = 22 of T=64; request r=18 e=21 -> checked positions 18..20, i.e. tokens 19..21 (all reply tokens, end token included)
+   generate: 1.51 s (1.987 tok/s; model load 51.6 s); window check: hold at all T positions, teacher-forced == reply: True
+   cp_prove: 152.6 s  (count.bin 109 -> 165 bytes); sender self-check: cp_verify YES; covered every reply token at exact match (2.79 s)
+   message: /home/jc2301/Projects/signed-model-output/agent-proof/demo-out/20261126-180929/messages/01-B-to-A.json (16.1 MB)
+   agent-A checks:
+     [PASS] signature  Ed25519 over type+body verifies with the pinned key of agent-B
+     [PASS] freshness  conversation a51f7e31.., seq 1 is next, not seen before
+     [PASS] commitment commitment ID, config hashes, window and tokenizer match the registry
+     [PASS] context    context hash equals the hash of my own copy of the conversation
+     [PASS] request    my rebuilt request file equals the sender's
+     [PASS] end-token  reply ends with end token 128009 and has none earlier
+     [PASS] text       reply text is the decoding of the token IDs
+     [PASS] cp_verify  cp_verify YES; covered every reply token at exact match [r=18 e=21 T=64 positions=18..20 tokens=19..21 y=no policy=exact-match; 2.77 s]
+     => ACCEPT
+
+== turn2: agent-A generates, proves, signs -> agent-B
+intgen: loaded L=28 T=64 V=128256 on cuda in 54 s; wsums.txt comparison: MATCH
+   reply: 'Red planet'  (3 tokens: [6161, 11841, 128009])
+   window: context 26 tokens + reply 3 = 29 of T=64; request r=25 e=28 -> checked positions 25..27, i.e. tokens 26..28 (all reply tokens, end token included)
+   generate: 1.61 s (1.86 tok/s; model load 53.8 s); window check: hold at all T positions, teacher-forced == reply: True
+   cp_prove: 94.3 s  (count.bin 165 -> 221 bytes); sender self-check: cp_verify YES; covered every reply token at exact match (2.84 s)
+   message: /home/jc2301/Projects/signed-model-output/agent-proof/demo-out/20261126-180929/messages/02-A-to-B.json (16.1 MB)
+   agent-B checks:
+     [PASS] signature  Ed25519 over type+body verifies with the pinned key of agent-A
+     [PASS] freshness  conversation a51f7e31.., seq 2 is next, not seen before
+     [PASS] commitment commitment ID, config hashes, window and tokenizer match the registry
+     [PASS] context    context hash equals the hash of my own copy of the conversation
+     [PASS] request    my rebuilt request file equals the sender's
+     [PASS] end-token  reply ends with end token 128009 and has none earlier
+     [PASS] text       reply text is the decoding of the token IDs
+     [PASS] cp_verify  cp_verify YES; covered every reply token at exact match [r=25 e=28 T=64 positions=25..27 tokens=26..28 y=no policy=exact-match; 2.78 s]
+     => ACCEPT
+
+== turn3: agent-B generates, proves, signs -> agent-A
+intgen: loaded L=28 T=64 V=128256 on cuda in 59 s; wsums.txt comparison: MATCH
+   reply: "That's a common nickname for Mars!"  (9 tokens: [4897, 596, 264, 4279, 30499, 369, 21725, 0, 128009])
+   window: context 33 tokens + reply 9 = 42 of T=64; request r=32 e=41 -> checked positions 32..40, i.e. tokens 33..41 (all reply tokens, end token included)
+   generate: 3.84 s (2.342 tok/s; model load 59.2 s); window check: hold at all T positions, teacher-forced == reply: True
+   cp_prove: 119.8 s  (count.bin 221 -> 277 bytes); sender self-check: cp_verify YES; covered every reply token at exact match (2.9 s)
+   message: /home/jc2301/Projects/signed-model-output/agent-proof/demo-out/20261126-180929/messages/03-B-to-A.json (16.1 MB)
+   agent-A checks:
+     [PASS] signature  Ed25519 over type+body verifies with the pinned key of agent-B
+     [PASS] freshness  conversation a51f7e31.., seq 3 is next, not seen before
+     [PASS] commitment commitment ID, config hashes, window and tokenizer match the registry
+     [PASS] context    context hash equals the hash of my own copy of the conversation
+     [PASS] request    my rebuilt request file equals the sender's
+     [PASS] end-token  reply ends with end token 128009 and has none earlier
+     [PASS] text       reply text is the decoding of the token IDs
+     [PASS] cp_verify  cp_verify YES; covered every reply token at exact match [r=32 e=41 T=64 positions=32..40 tokens=33..41 y=no policy=exact-match; 2.72 s]
+     => ACCEPT
+
+== turn4-truncated: agent-A generates, proves, signs -> agent-B
+intgen: loaded L=28 T=64 V=128256 on cuda in 50 s; wsums.txt comparison: MATCH
+   reply: 'Mars is often referred to as the "Red Planet" due to its reddish appearance'  (18 tokens: [44, 1590, 374, 3629, 14183, 311, 439, 279, 330, 6161, 29935, 1, 4245, 311, 1202, 63244, 819, 11341])
+   window: context 46 tokens + reply 18 = 64 of T=64; request r=45 e=63 -> checked positions 45..62, i.e. tokens 46..63 (all reply tokens, NO end token)
+   generate: 6.81 s (2.645 tok/s; model load 49.6 s); window check: hold at all T positions, teacher-forced == reply: True
+   cp_prove: 181.1 s  (count.bin 277 -> 333 bytes); sender self-check: cp_verify YES; covered every reply token at exact match (2.74 s)
+   message: /home/jc2301/Projects/signed-model-output/agent-proof/demo-out/20261126-180929/messages/04-A-to-B-truncated.json (16.1 MB)
+   agent-B checks:
+     [PASS] signature  Ed25519 over type+body verifies with the pinned key of agent-A
+     [PASS] freshness  conversation a51f7e31.., seq 4 is next, not seen before
+     [PASS] commitment commitment ID, config hashes, window and tokenizer match the registry
+     [PASS] context    context hash equals the hash of my own copy of the conversation
+     [PASS] request    my rebuilt request file equals the sender's
+     [FAIL] end-token  reply does not end with an end token (it may be cut short)
+     [PASS] text       reply text is the decoding of the token IDs
+     [PASS] cp_verify  cp_verify YES; covered every reply token at exact match [r=45 e=63 T=64 positions=45..62 tokens=46..63 y=no policy=exact-match; 2.71 s]
+     => REJECT  (reason: end-token: reply does not end with an end token (it may be cut short))
+
+================ negative tests ================
+
+-- CONTROL: honest turn 1 re-checked by A: ACCEPT
+
+-- NEGATIVE: tampered reply token
+   B changes reply token 0 from 44 ('M') to 50076 (' Venus'), rebuilds the request to match and signs again; the proof is the honest one
+     [PASS] signature  Ed25519 over type+body verifies with the pinned key of agent-B
+     [PASS] freshness  conversation a51f7e31.., seq 1 is next, not seen before
+     [PASS] commitment commitment ID, config hashes, window and tokenizer match the registry
+     [PASS] context    context hash equals the hash of my own copy of the conversation
+     [PASS] request    my rebuilt request file equals the sender's
+     [PASS] end-token  reply ends with end token 128009 and has none earlier
+     [PASS] text       reply text is the decoding of the token IDs
+     [FAIL] cp_verify  cp_verify did not accept: exit 1, last line 'NO: proof-refused' [NO: proof-refused; 0.89 s]
+     => REJECT  (reason: cp_verify: cp_verify did not accept: exit 1, last line 'NO: proof-refused' [NO: proof-refused; 0.89 s])
+   expected: REJECT by 'cp_verify' -> OK
+
+-- NEGATIVE: tampered context
+   B signs a claim that its reply answers an opener 'Name one star...' that A never sent
+     [PASS] signature  Ed25519 over type+body verifies with the pinned key of agent-B
+     [PASS] freshness  conversation a51f7e31.., seq 1 is next, not seen before
+     [PASS] commitment commitment ID, config hashes, window and tokenizer match the registry
+     [FAIL] context    context hash differs from my own copy of the conversation
+     [FAIL] request    my rebuilt request file differs from the sender's (proof is for another window)
+     [PASS] end-token  reply ends with end token 128009 and has none earlier
+     [PASS] text       reply text is the decoding of the token IDs
+     [PASS] cp_verify  cp_verify YES; covered every reply token at exact match [r=18 e=21 T=64 positions=18..20 tokens=19..21 y=no policy=exact-match; 2.78 s]
+     => REJECT  (reason: context: context hash differs from my own copy of the conversation)
+   expected: REJECT by 'context' -> OK
+
+-- NEGATIVE: wrong commitment ID
+   B names commitment 01712f67aab8c0f9.. (not pinned for agent-B) and signs again
+     [PASS] signature  Ed25519 over type+body verifies with the pinned key of agent-B
+     [PASS] freshness  conversation a51f7e31.., seq 1 is next, not seen before
+     [FAIL] commitment commitment ID 01712f67aab8c0f9.. is not pinned for agent-B
+     [PASS] context    context hash equals the hash of my own copy of the conversation
+     [PASS] request    my rebuilt request file equals the sender's
+     [PASS] end-token  reply ends with end token 128009 and has none earlier
+     [PASS] text       reply text is the decoding of the token IDs
+     [FAIL] cp_verify  not run (no pinned commitment or no rebuilt request)
+     => REJECT  (reason: commitment: commitment ID 01712f67aab8c0f9.. is not pinned for agent-B)
+   expected: REJECT by 'commitment' -> OK
+
+-- NEGATIVE: replayed message
+   the honest turn-1 message, delivered a second time after A accepted it
+     [PASS] signature  Ed25519 over type+body verifies with the pinned key of agent-B
+     [FAIL] freshness  envelope already accepted (replay); seq 1 is not the next (2); prev_hash is not the last accepted message
+     [PASS] commitment commitment ID, config hashes, window and tokenizer match the registry
+     [FAIL] context    context hash differs from my own copy of the conversation
+     [FAIL] request    my rebuilt request file differs from the sender's (proof is for another window)
+     [PASS] end-token  reply ends with end token 128009 and has none earlier
+     [PASS] text       reply text is the decoding of the token IDs
+     [FAIL] cp_verify  cp_verify did not accept: exit 1, last line 'NO: proof-refused' [NO: proof-refused; 0.89 s]
+     => REJECT  (reason: freshness: envelope already accepted (replay); seq 1 is not the next (2); prev_hash is not the last accepted message)
+   expected: REJECT by 'freshness' -> OK
+
+-- NEGATIVE: bad signature (bit flip)
+   one bit of the honest message's signature flipped
+     [FAIL] signature  signature does not verify with the pinned key of 'agent-B'
+     [PASS] freshness  conversation a51f7e31.., seq 1 is next, not seen before
+     [PASS] commitment commitment ID, config hashes, window and tokenizer match the registry
+     [PASS] context    context hash equals the hash of my own copy of the conversation
+     [PASS] request    my rebuilt request file equals the sender's
+     [PASS] end-token  reply ends with end token 128009 and has none earlier
+     [PASS] text       reply text is the decoding of the token IDs
+     [PASS] cp_verify  cp_verify YES; covered every reply token at exact match [r=18 e=21 T=64 positions=18..20 tokens=19..21 y=no policy=exact-match; 2.71 s]
+     => REJECT  (reason: signature: signature does not verify with the pinned key of 'agent-B')
+   expected: REJECT by 'signature' -> OK
+
+-- NEGATIVE: signature by an impostor key
+   mallory re-sends B's exact body (valid proof included) signed with her own key, claiming sender agent-B
+     [FAIL] signature  signature does not verify with the pinned key of 'agent-B'
+     [PASS] freshness  conversation a51f7e31.., seq 1 is next, not seen before
+     [PASS] commitment commitment ID, config hashes, window and tokenizer match the registry
+     [PASS] context    context hash equals the hash of my own copy of the conversation
+     [PASS] request    my rebuilt request file equals the sender's
+     [PASS] end-token  reply ends with end token 128009 and has none earlier
+     [PASS] text       reply text is the decoding of the token IDs
+     [PASS] cp_verify  cp_verify YES; covered every reply token at exact match [r=18 e=21 T=64 positions=18..20 tokens=19..21 y=no policy=exact-match; 2.74 s]
+     => REJECT  (reason: signature: signature does not verify with the pinned key of 'agent-B')
+   expected: REJECT by 'signature' -> OK
+
+-- NEGATIVE: tampered token, not re-signed
+   the body changes in transit; the signature no longer covers it
+     [FAIL] signature  signature does not verify with the pinned key of 'agent-B'
+     [PASS] freshness  conversation a51f7e31.., seq 1 is next, not seen before
+     [PASS] commitment commitment ID, config hashes, window and tokenizer match the registry
+     [PASS] context    context hash equals the hash of my own copy of the conversation
+     [FAIL] request    my rebuilt request file differs from the sender's (proof is for another window)
+     [PASS] end-token  reply ends with end token 128009 and has none earlier
+     [FAIL] text       reply text does not decode from the token IDs
+     [FAIL] cp_verify  cp_verify did not accept: exit 1, last line 'NO: proof-refused' [NO: proof-refused; 0.88 s]
+     => REJECT  (reason: signature: signature does not verify with the pinned key of 'agent-B')
+   expected: REJECT by 'signature' -> OK
+
+-- NEGATIVE: reply stops before the end token
+   A's turn-4 reply ran into the end of the 64-token window; its proof is valid and covers every token it has, but it has no end-of-turn token
+     [PASS] signature  Ed25519 over type+body verifies with the pinned key of agent-A
+     [PASS] freshness  conversation a51f7e31.., seq 4 is next, not seen before
+     [PASS] commitment commitment ID, config hashes, window and tokenizer match the registry
+     [PASS] context    context hash equals the hash of my own copy of the conversation
+     [PASS] request    my rebuilt request file equals the sender's
+     [FAIL] end-token  reply does not end with an end token (it may be cut short)
+     [PASS] text       reply text is the decoding of the token IDs
+     [PASS] cp_verify  cp_verify YES; covered every reply token at exact match [r=45 e=63 T=64 positions=45..62 tokens=46..63 y=no policy=exact-match; 2.73 s]
+     => REJECT  (reason: end-token: reply does not end with an end token (it may be cut short))
+   expected: REJECT by 'end-token' -> OK
+
+-- NEGATIVE: proof for a different context
+   at turn 3 B replies 'Mars' and attaches turn 1's valid proof and request (made for the 19-token context of turn 1, not this 33-token one)
+     [PASS] signature  Ed25519 over type+body verifies with the pinned key of agent-B
+     [PASS] freshness  conversation a51f7e31.., seq 3 is next, not seen before
+     [PASS] commitment commitment ID, config hashes, window and tokenizer match the registry
+     [PASS] context    context hash equals the hash of my own copy of the conversation
+     [FAIL] request    my rebuilt request file differs from the sender's (proof is for another window)
+     [PASS] end-token  reply ends with end token 128009 and has none earlier
+     [PASS] text       reply text is the decoding of the token IDs
+     [FAIL] cp_verify  cp_verify did not accept: exit 1, last line 'NO: proof-refused' [NO: proof-refused; 0.87 s]
+     => REJECT  (reason: request: my rebuilt request file differs from the sender's (proof is for another window))
+   expected: REJECT by 'request' -> OK
+
+-- ROLLOVER messages
+   rollover to an ID not vouched for in A's registry: REJECT (rollover: signed by the agent, but the new commitment ID is not vouched for in my registry (get it from the party that vouches for the model))
+   same rollover after A's operator pins the new ID out of band: ACCEPT (rollover accepted: new commitment is vouched and the agent signed the switch)
+   the same rollover signed by mallory: REJECT (rollover: bad signature or unknown sender)
+
+================ summary ================
+  OK  control: honest turn 1                 -> ACCEPT: accepted
+  OK  tampered reply token                   -> REJECT: cp_verify: cp_verify did not accept: exit 1, last line 'NO: proof-refused' [NO: proof-refused; 0.89 s]
+  OK  tampered context                       -> REJECT: context: context hash differs from my own copy of the conversation
+  OK  wrong commitment ID                    -> REJECT: commitment: commitment ID 01712f67aab8c0f9.. is not pinned for agent-B
+  OK  replayed message                       -> REJECT: freshness: envelope already accepted (replay); seq 1 is not the next (2); prev_hash is not the last accepted message
+  OK  bad signature (bit flip)               -> REJECT: signature: signature does not verify with the pinned key of 'agent-B'
+  OK  signature by an impostor key           -> REJECT: signature: signature does not verify with the pinned key of 'agent-B'
+  OK  tampered token, not re-signed          -> REJECT: signature: signature does not verify with the pinned key of 'agent-B'
+  OK  reply stops before the end token       -> REJECT: end-token: reply does not end with an end token (it may be cut short)
+  OK  proof for a different context          -> REJECT: request: my rebuilt request file differs from the sender's (proof is for another window)
+  OK  rollover to unvouched ID               -> REJECT: rollover: signed by the agent, but the new commitment ID is not vouched for in my registry (get it from the party that vouches for the model)
+  OK  rollover to vouched ID                 -> ACCEPT: rollover accepted: new commitment is vouched and the agent signed the switch
+  OK  rollover signed by impostor            -> REJECT: rollover: bad signature or unknown sender
+  all as expected: True

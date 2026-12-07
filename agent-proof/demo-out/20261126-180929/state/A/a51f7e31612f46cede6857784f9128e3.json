@@ -1,0 +1,71 @@
+{
+ "conversation_id": "a51f7e31612f46cede6857784f9128e3",
+ "participants": [
+  "agent-A",
+  "agent-B"
+ ],
+ "messages": [
+  {
+   "speaker": "agent-A",
+   "tokens": [
+    678,
+    832,
+    11841,
+    13,
+    22559,
+    304,
+    1403,
+    4339,
+    13,
+    128009
+   ],
+   "seq": 0,
+   "envelope_hash": "192524e4f89d8bced3066eebb0c3e5c9d6eb04e8c64da05b0f28ea3d70e428fc"
+  },
+  {
+   "speaker": "agent-B",
+   "tokens": [
+    44,
+    1590,
+    128009
+   ],
+   "seq": 1,
+   "envelope_hash": "85800e6604ec7092c6f08dbd623f6806400f223c9206a7ddcb28bb4aa94eae18"
+  },
+  {
+   "speaker": "agent-A",
+   "tokens": [
+    6161,
+    11841,
+    128009
+   ],
+   "seq": 2,
+   "envelope_hash": "63b905affb9e8134cedfa3cc09db12147233e07a205ee85b1064022adc52e285"
+  },
+  {
+   "speaker": "agent-B",
+   "tokens": [
+    4897,
+    596,
+    264,
+    4279,
+    30499,
+    369,
+    21725,
+    0,
+    128009
+   ],
+   "seq": 3,
+   "envelope_hash": "f1323c26a51024ec65e17678aeca3a823a9cafff860c58cb81eaac0bb5180c00"
+  }
+ ],
+ "seen": [
+  "192524e4f89d8bced3066eebb0c3e5c9d6eb04e8c64da05b0f28ea3d70e428fc",
+  "85800e6604ec7092c6f08dbd623f6806400f223c9206a7ddcb28bb4aa94eae18",
+  "63b905affb9e8134cedfa3cc09db12147233e07a205ee85b1064022adc52e285",
+  "f1323c26a51024ec65e17678aeca3a823a9cafff860c58cb81eaac0bb5180c00"
+ ],
+ "last_seq": 3,
+ "last_hash": "f1323c26a51024ec65e17678aeca3a823a9cafff860c58cb81eaac0bb5180c00",
+ "last_timestamp": "2026-11-26T18:52:37Z"
+}

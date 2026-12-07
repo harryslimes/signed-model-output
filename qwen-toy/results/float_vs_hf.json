@@ -1,0 +1,7 @@
+{
+ "windows": 16,
+ "max_abs_logit_diff_vs_hf_fp32": 1.7123176366373727e-05,
+ "max_abs_logit_diff_vs_hf_fp64": 6.635715521952079e-06,
+ "logit_absmax": 23.594738117639924,
+ "top1_agreement_vs_hf_fp32": 1.0
+}

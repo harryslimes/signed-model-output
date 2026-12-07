@@ -1,0 +1,57 @@
+{
+ "note": "Pinned by each receiver's operator before any prompt; never taken from a sender.",
+ "agents": {
+  "agent-A": {
+   "ed25519_pub": "fcfea504833d8a2c44993372f10dcee99d1bcc78d6f24cbb28dee55c79e80171",
+   "key_id": "8d80851ee2c6ed9c",
+   "commitments": {
+    "fca60c42302b4a3a8d6d7f56e79bffe2f1d45b6708fdacaf664d8274e7b67adf": {
+     "config_sha256": {
+      "policy.txt": "0345b89b2088ac84dba8f33d8dffe69c47a583e1247d2e2995257108e8b3a929",
+      "KL.bin": "0f6276796b258df8c0cb1d881d71fe75caa63d92529bc22d08b08831e3d6b341",
+      "layout.txt": "e5249eb5bddcafb06242ae4c50ea7e2b7d0f16882dc478913c64d36c6b838cfa"
+     },
+     "config_dir": "/home/jc2301/Projects/signed-model-output/agent-proof/pinned/fca60c42302b4a3a8d6d7f56e79bffe2f1d45b6708fdacaf664d8274e7b67adf/config",
+     "public_key_dir": "/home/jc2301/Projects/signed-model-output/agent-proof/pinned/fca60c42302b4a3a8d6d7f56e79bffe2f1d45b6708fdacaf664d8274e7b67adf/ivk",
+     "window_T": 64,
+     "tokenizer_sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+     "end_tokens": [
+      128001,
+      128008,
+      128009
+     ],
+     "chat_format": "llama3-chat-nosystem-v1",
+     "proof_of_work_bits": 32,
+     "model": "Llama 3.2 3B Instruct, integer model packed in FlashProve MoE layout, kit r28b, 64-token window"
+    }
+   },
+   "vouched_commitments": {}
+  },
+  "agent-B": {
+   "ed25519_pub": "4b0b228bca85878cae3443f02cbc81a81135703a280a0a6866ba6976df95f926",
+   "key_id": "c889f1103855f481",
+   "commitments": {
+    "fca60c42302b4a3a8d6d7f56e79bffe2f1d45b6708fdacaf664d8274e7b67adf": {
+     "config_sha256": {
+      "policy.txt": "0345b89b2088ac84dba8f33d8dffe69c47a583e1247d2e2995257108e8b3a929",
+      "KL.bin": "0f6276796b258df8c0cb1d881d71fe75caa63d92529bc22d08b08831e3d6b341",
+      "layout.txt": "e5249eb5bddcafb06242ae4c50ea7e2b7d0f16882dc478913c64d36c6b838cfa"
+     },
+     "config_dir": "/home/jc2301/Projects/signed-model-output/agent-proof/pinned/fca60c42302b4a3a8d6d7f56e79bffe2f1d45b6708fdacaf664d8274e7b67adf/config",
+     "public_key_dir": "/home/jc2301/Projects/signed-model-output/agent-proof/pinned/fca60c42302b4a3a8d6d7f56e79bffe2f1d45b6708fdacaf664d8274e7b67adf/ivk",
+     "window_T": 64,
+     "tokenizer_sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+     "end_tokens": [
+      128001,
+      128008,
+      128009
+     ],
+     "chat_format": "llama3-chat-nosystem-v1",
+     "proof_of_work_bits": 32,
+     "model": "Llama 3.2 3B Instruct, integer model packed in FlashProve MoE layout, kit r28b, 64-token window"
+    }
+   },
+   "vouched_commitments": {}
+  }
+ }
+}
